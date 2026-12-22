@@ -1,0 +1,1665 @@
+{
+  "updated": "2026-12-22",
+  "note": "Tylko wydarzenia z oficjalnych stron organizatorów, instytucji i miast. Pole city: slupsk, ustka.",
+  "events": [
+    {
+      "id": "slupsk-2026-11-10-nasz-dziadek-stefan-morawski",
+      "city": "slupsk",
+      "title": "Wystawa „Nasz Dziadek. Stefan Morawski w pamięci Słupszczan i Słupszczanek”",
+      "date": "2026-11-10",
+      "time": null,
+      "endDate": "2027-01-10",
+      "category": "wystawa",
+      "place": "Galeria OT Rondo",
+      "address": "ul. Niedziałkowskiego 5a, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": null,
+      "description": "Portret artysty i pedagoga w setną rocznicę urodzin: prace, pamiątki i wspomnienia.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3266-wystawa-nasz-dziadek-stefan-morawski-w-pamieci-slupszczan-i-slupszczanek"
+      }
+    },
+    {
+      "id": "slupsk-2026-11-16-zielone-i-szare",
+      "city": "slupsk",
+      "title": "Wystawa fotografii „Zielone i szare”",
+      "date": "2026-11-16",
+      "time": null,
+      "endDate": "2027-01-31",
+      "category": "wystawa",
+      "place": "Herbaciarnia w Spichlerzu Richtera",
+      "address": "Słupsk",
+      "organizer": "Muzeum Pomorza Środkowego w Słupsku",
+      "price": "Wstęp wolny",
+      "description": "Portrety wśród przyrody Aliny Częścik i czarno-biała architektura Ewy Mazur. W godzinach pracy Herbaciarni.",
+      "source": {
+        "name": "Muzeum Pomorza Środkowego",
+        "url": "https://muzeum.slupsk.pl/aktualnosci/wystawy/zielone-i-szare-wystawa-fotografii-aliny-czescik-i-ewy-mazur/"
+      }
+    },
+    {
+      "id": "slupsk-2026-12-03-prady-stale-i-zmienne",
+      "city": "slupsk",
+      "title": "Wystawa „Prądy stałe i zmienne”",
+      "date": "2026-12-03",
+      "time": null,
+      "endDate": "2027-01-31",
+      "category": "wystawa",
+      "place": "BGSW Podgrodzie i Baszta",
+      "address": "ul. Partyzantów 31a i al. F. Nullo 8, Słupsk",
+      "organizer": "Bałtycka Galeria Sztuki Współczesnej",
+      "price": "5 zł, ulgowy 2 zł; w czwartki wstęp wolny",
+      "description": "Malarstwo o morzu z kolekcji galerii, w dwóch miejscach: Podgrodzie i Baszta Czarownic. Wt. 11–19, śr.–nd. 10–18.",
+      "source": {
+        "name": "Bałtycka Galeria Sztuki Współczesnej",
+        "url": "https://bgsw.pl/prady-stale-i-zmienne/"
+      }
+    },
+    {
+      "id": "ustka-2026-12-04-baltyckie-rewizje-soniczne",
+      "city": "ustka",
+      "title": "Wystawa „Bałtyckie Rewizje Soniczne”",
+      "date": "2026-12-04",
+      "time": null,
+      "endDate": "2027-02-07",
+      "category": "wystawa",
+      "place": "BGSW Ustka",
+      "address": "ul. Gen. Zaruskiego 1a, Ustka",
+      "organizer": "Bałtycka Galeria Sztuki Współczesnej",
+      "price": "5 zł, ulgowy 2 zł; w czwartki wstęp wolny",
+      "description": "Wystawa edukacyjna o dźwiękach miasta, natury i Pomorza. Wt. 11–19, śr.–nd. 10–18.",
+      "source": {
+        "name": "Bałtycka Galeria Sztuki Współczesnej",
+        "url": "https://bgsw.pl/baltyckie-rewizje-soniczne/"
+      }
+    },
+    {
+      "id": "slupsk-2026-12-27-kino-hokus",
+      "city": "slupsk",
+      "title": "Hokus: Królestwo Magii (polski dubbing)",
+      "date": "2026-12-27",
+      "time": "13:45",
+      "category": "kino",
+      "place": "Kino Rejs",
+      "address": "al. 3 Maja 22, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": null,
+      "description": "Animacja o nastolatce, która odkrywa w sobie magiczne moce i rusza z mamą do krainy czarownic. 110 min.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3289-hokus-krolestwo-magii"
+      }
+    },
+    {
+      "id": "slupsk-2026-12-27-kino-debiut",
+      "city": "slupsk",
+      "title": "Debiut",
+      "date": "2026-12-27",
+      "time": "15:45",
+      "category": "kino",
+      "place": "Kino Rejs",
+      "address": "al. 3 Maja 22, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": null,
+      "description": "Mona, dotąd pani domu, dostaje rolę w lokalnym teatrze. Reżyseria: Jesse Eisenberg, w roli głównej Julianne Moore. 105 min.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3290-debiut"
+      }
+    },
+    {
+      "id": "slupsk-2026-12-27-kino-diuna",
+      "city": "slupsk",
+      "title": "Diuna: Część trzecia",
+      "date": "2026-12-27",
+      "time": "18:00",
+      "category": "kino",
+      "place": "Kino Rejs",
+      "address": "al. 3 Maja 22, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": null,
+      "description": "Finał trylogii Denisa Villeneuve’a. Akcja dzieje się prawie 20 lat po przejęciu władzy przez Paula Atrydę. 150 min.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3285-diuna-czesc-trzecia"
+      }
+    },
+    {
+      "id": "slupsk-2026-12-28-kino-hokus",
+      "city": "slupsk",
+      "title": "Hokus: Królestwo Magii (polski dubbing)",
+      "date": "2026-12-28",
+      "time": "15:45",
+      "category": "kino",
+      "place": "Kino Rejs",
+      "address": "al. 3 Maja 22, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": null,
+      "description": "Animacja o nastolatce, która odkrywa w sobie magiczne moce i rusza z mamą do krainy czarownic. 110 min.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3289-hokus-krolestwo-magii"
+      }
+    },
+    {
+      "id": "slupsk-2026-12-28-warsztaty-cyjanotypii",
+      "city": "slupsk",
+      "title": "Warsztaty cyjanotypii z Raisą Kadyrovą",
+      "date": "2026-12-28",
+      "time": "16:30",
+      "category": "warsztaty",
+      "place": "Szkoła Kultury SOK, sala 22",
+      "address": "ul. Banacha 17, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": "50 zł",
+      "description": "Jedna z najstarszych technik fotograficznych w praktyce. Najwyżej 10 osób, obowiązują zapisy.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3313-warsztaty-cyjanotypii-z-raisa-kadyrova-w-szkole-kultury"
+      }
+    },
+    {
+      "id": "slupsk-2026-12-28-kino-debiut",
+      "city": "slupsk",
+      "title": "Debiut",
+      "date": "2026-12-28",
+      "time": "18:00",
+      "category": "kino",
+      "place": "Kino Rejs",
+      "address": "al. 3 Maja 22, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": null,
+      "description": "Mona, dotąd pani domu, dostaje rolę w lokalnym teatrze. Reżyseria: Jesse Eisenberg, w roli głównej Julianne Moore. 105 min.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3290-debiut"
+      }
+    },
+    {
+      "id": "slupsk-2026-12-28-kino-diuna",
+      "city": "slupsk",
+      "title": "Diuna: Część trzecia",
+      "date": "2026-12-28",
+      "time": "20:15",
+      "category": "kino",
+      "place": "Kino Rejs",
+      "address": "al. 3 Maja 22, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": null,
+      "description": "Finał trylogii Denisa Villeneuve’a. Akcja dzieje się prawie 20 lat po przejęciu władzy przez Paula Atrydę. 150 min.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3285-diuna-czesc-trzecia"
+      }
+    },
+    {
+      "id": "slupsk-2026-12-29-kino-debiut",
+      "city": "slupsk",
+      "title": "Debiut",
+      "date": "2026-12-29",
+      "time": "13:00",
+      "category": "kino",
+      "place": "Kino Rejs",
+      "address": "al. 3 Maja 22, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": null,
+      "description": "Mona, dotąd pani domu, dostaje rolę w lokalnym teatrze. Reżyseria: Jesse Eisenberg, w roli głównej Julianne Moore. 105 min.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3290-debiut"
+      }
+    },
+    {
+      "id": "slupsk-2026-12-29-kino-diuna",
+      "city": "slupsk",
+      "title": "Diuna: Część trzecia",
+      "date": "2026-12-29",
+      "time": "15:00",
+      "category": "kino",
+      "place": "Kino Rejs",
+      "address": "al. 3 Maja 22, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": null,
+      "description": "Finał trylogii Denisa Villeneuve’a. Akcja dzieje się prawie 20 lat po przejęciu władzy przez Paula Atrydę. 150 min.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3285-diuna-czesc-trzecia"
+      }
+    },
+    {
+      "id": "slupsk-2026-12-29-kino-hokus",
+      "city": "slupsk",
+      "title": "Hokus: Królestwo Magii (polski dubbing)",
+      "date": "2026-12-29",
+      "time": "18:00",
+      "category": "kino",
+      "place": "Kino Rejs",
+      "address": "al. 3 Maja 22, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": null,
+      "description": "Animacja o nastolatce, która odkrywa w sobie magiczne moce i rusza z mamą do krainy czarownic. 110 min.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3289-hokus-krolestwo-magii"
+      }
+    },
+    {
+      "id": "slupsk-2026-12-30-kino-hokus",
+      "city": "slupsk",
+      "title": "Hokus: Królestwo Magii (polski dubbing)",
+      "date": "2026-12-30",
+      "time": "15:45",
+      "category": "kino",
+      "place": "Kino Rejs",
+      "address": "al. 3 Maja 22, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": null,
+      "description": "Animacja o nastolatce, która odkrywa w sobie magiczne moce i rusza z mamą do krainy czarownic. 110 min.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3289-hokus-krolestwo-magii"
+      }
+    },
+    {
+      "id": "slupsk-2026-12-30-kino-debiut",
+      "city": "slupsk",
+      "title": "Debiut",
+      "date": "2026-12-30",
+      "time": "18:00",
+      "category": "kino",
+      "place": "Kino Rejs",
+      "address": "al. 3 Maja 22, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": null,
+      "description": "Mona, dotąd pani domu, dostaje rolę w lokalnym teatrze. Reżyseria: Jesse Eisenberg, w roli głównej Julianne Moore. 105 min.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3290-debiut"
+      }
+    },
+    {
+      "id": "slupsk-2026-12-30-kino-diuna",
+      "city": "slupsk",
+      "title": "Diuna: Część trzecia",
+      "date": "2026-12-30",
+      "time": "20:15",
+      "category": "kino",
+      "place": "Kino Rejs",
+      "address": "al. 3 Maja 22, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": null,
+      "description": "Finał trylogii Denisa Villeneuve’a. Akcja dzieje się prawie 20 lat po przejęciu władzy przez Paula Atrydę. 150 min.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3285-diuna-czesc-trzecia"
+      }
+    },
+    {
+      "id": "ustka-2026-12-31-dj-set",
+      "city": "ustka",
+      "title": "DJ set na zakończenie roku: Agata PLK Polak",
+      "date": "2026-12-31",
+      "time": "18:00",
+      "category": "koncert",
+      "place": "BGSW Ustka",
+      "address": "ul. Gen. Zaruskiego 1a, Ustka",
+      "organizer": "Bałtycka Galeria Sztuki Współczesnej",
+      "price": null,
+      "description": "Muzyczne pożegnanie roku w galerii. Wiek 18+.",
+      "source": {
+        "name": "Bałtycka Galeria Sztuki Współczesnej",
+        "url": "https://bgsw.pl/baltyckie-rewizje-soniczne/"
+      }
+    },
+    {
+      "id": "slupsk-2026-12-31-gala-sylwestrowa",
+      "city": "slupsk",
+      "title": "Gala Sylwestrowa",
+      "date": "2026-12-31",
+      "time": "20:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "190 zł",
+      "description": "Sylwester w filharmonii: opera, operetka, musical i muzyka symfoniczna na pożegnanie roku.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/gala-sylwestrowa/"
+      }
+    },
+    {
+      "id": "slupsk-2026-12-31-ania-z-zielonego-wzgorza",
+      "city": "slupsk",
+      "title": "Ania z Zielonego Wzgórza",
+      "date": "2026-12-31",
+      "time": "20:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": null,
+      "description": "Tegoroczna premiera Nowego Teatru (19 grudnia) na motywach powieści Lucy Maud Montgomery.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/ania-z-zielonego-wzgorza/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-01-ania-z-zielonego-wzgorza",
+      "city": "slupsk",
+      "title": "Ania z Zielonego Wzgórza",
+      "date": "2027-01-01",
+      "time": "19:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": "80 zł, ulgowy 65 zł (cennik teatru)",
+      "description": "Tegoroczna premiera Nowego Teatru (19 grudnia) na motywach powieści Lucy Maud Montgomery.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/ania-z-zielonego-wzgorza/"
+      }
+    },
+    {
+      "id": "ustka-2027-01-02-warsztaty-plk-polak",
+      "city": "ustka",
+      "title": "Warsztaty dźwiękowe z Agatą PLK Polak",
+      "date": "2027-01-02",
+      "time": "13:00",
+      "category": "warsztaty",
+      "place": "BGSW Ustka",
+      "address": "ul. Gen. Zaruskiego 1a, Ustka",
+      "organizer": "Bałtycka Galeria Sztuki Współczesnej",
+      "price": null,
+      "description": "Dla osób od 8 lat, obowiązują zapisy. Warsztaty także 3 stycznia o 13:00.",
+      "source": {
+        "name": "Bałtycka Galeria Sztuki Współczesnej",
+        "url": "https://bgsw.pl/baltyckie-rewizje-soniczne/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-02-kino-hokus",
+      "city": "slupsk",
+      "title": "Hokus: Królestwo Magii (polski dubbing)",
+      "date": "2027-01-02",
+      "time": "15:45",
+      "category": "kino",
+      "place": "Kino Rejs",
+      "address": "al. 3 Maja 22, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": null,
+      "description": "Animacja o nastolatce, która odkrywa w sobie magiczne moce i rusza z mamą do krainy czarownic. 110 min.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3289-hokus-krolestwo-magii"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-02-ania-z-zielonego-wzgorza",
+      "city": "slupsk",
+      "title": "Ania z Zielonego Wzgórza",
+      "date": "2027-01-02",
+      "time": "19:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": "80 zł, ulgowy 65 zł (cennik teatru)",
+      "description": "Tegoroczna premiera Nowego Teatru (19 grudnia) na motywach powieści Lucy Maud Montgomery.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/ania-z-zielonego-wzgorza/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-02-kino-debiut",
+      "city": "slupsk",
+      "title": "Debiut",
+      "date": "2027-01-02",
+      "time": "20:15",
+      "category": "kino",
+      "place": "Kino Rejs",
+      "address": "al. 3 Maja 22, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": null,
+      "description": "Mona, dotąd pani domu, dostaje rolę w lokalnym teatrze. Reżyseria: Jesse Eisenberg, w roli głównej Julianne Moore. 105 min.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3290-debiut"
+      }
+    },
+    {
+      "id": "ustka-2027-01-03-integracja-morsow",
+      "city": "ustka",
+      "title": "IV Wielka Integracja Morsów",
+      "date": "2027-01-03",
+      "time": "10:00",
+      "endTime": "15:00",
+      "category": "sport",
+      "place": "Forest Family Resort i plaża",
+      "address": "ul. Kościuszki 19, Ustka",
+      "organizer": "Pomorze Ustka Resort Zdrowia i Wypoczynku oraz OSiR Ustka",
+      "price": "Pakiet uczestnika od 40 zł, zapisy",
+      "description": "Parada w strojach superbohaterów (12:00), wspólne wejście do Bałtyku (12:15), ognisko, sauna i koncert. Koniec o 15:00.",
+      "source": {
+        "name": "Miasto Ustka",
+        "url": "https://www.ustka.pl/pl/news/content/11663"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-03-kino-hokus",
+      "city": "slupsk",
+      "title": "Hokus: Królestwo Magii (polski dubbing)",
+      "date": "2027-01-03",
+      "time": "13:45",
+      "category": "kino",
+      "place": "Kino Rejs",
+      "address": "al. 3 Maja 22, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": null,
+      "description": "Animacja o nastolatce, która odkrywa w sobie magiczne moce i rusza z mamą do krainy czarownic. 110 min.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3289-hokus-krolestwo-magii"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-03-ania-z-zielonego-wzgorza",
+      "city": "slupsk",
+      "title": "Ania z Zielonego Wzgórza",
+      "date": "2027-01-03",
+      "time": "16:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": "80 zł, ulgowy 65 zł (cennik teatru)",
+      "description": "Tegoroczna premiera Nowego Teatru (19 grudnia) na motywach powieści Lucy Maud Montgomery.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/ania-z-zielonego-wzgorza/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-03-kino-debiut",
+      "city": "slupsk",
+      "title": "Debiut",
+      "date": "2027-01-03",
+      "time": "18:00",
+      "category": "kino",
+      "place": "Kino Rejs",
+      "address": "al. 3 Maja 22, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": null,
+      "description": "Mona, dotąd pani domu, dostaje rolę w lokalnym teatrze. Reżyseria: Jesse Eisenberg, w roli głównej Julianne Moore. 105 min.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3290-debiut"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-08-tangowy-weekend",
+      "city": "slupsk",
+      "title": "IV Tangowy Weekend Słupski",
+      "date": "2027-01-08",
+      "time": null,
+      "endDate": "2027-01-10",
+      "category": "inne",
+      "place": "Różne miejsca w Słupsku",
+      "address": "Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": null,
+      "description": "Trzy dni z tangiem argentyńskim i polskim: warsztaty, koncerty i milonga. Początek 8 stycznia o 16:30, szczegółowy program na stronie SOK.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3302-iv-tangowy-weekend-slupski-czyli-lato-z-buenos-aires-w-naszym-miescie"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-08-musialam-spiewac",
+      "city": "slupsk",
+      "title": "„Musiałam śpiewać” – monodram muzyczny",
+      "date": "2027-01-08",
+      "time": "18:00",
+      "category": "teatr",
+      "place": "Ośrodek Teatralny Rondo",
+      "address": "ul. Niedziałkowskiego 5a, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": "Bilety online i w kasie OT Rondo",
+      "description": "Opowieść o Wierze Gran na motywach książki Agaty Tuszyńskiej. Występuje Katarzyna Reichert. 55 minut.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3315-musialam-spiewac-monodram-muzyczny-w-ramach-iv-tangowego-weekendu-slupskiego"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-08-pociag-do-klasyki-podroz-dookola-s",
+      "city": "slupsk",
+      "title": "Pociąg do klasyki – podróż dookoła świata",
+      "date": "2027-01-08",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "wydarzenie gościnne w Filharmonii (organizator zewnętrzny)",
+      "price": "170 zł",
+      "description": "Widowisko, w którym śpiewacy, tancerze i orkiestra zabierają widzów w muzyczną podróż z przystankami.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/pociag-do-klasyki-podroz-dookola-swiata/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-08-zapolska-superstar",
+      "city": "slupsk",
+      "title": "Zapolska Superstar",
+      "date": "2027-01-08",
+      "time": "19:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": "80 zł, ulgowy 65 zł (cennik teatru)",
+      "description": "Spektakl z repertuaru Nowego Teatru w Słupsku.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/zapolska-superstar/"
+      }
+    },
+    {
+      "id": "ustka-2027-01-09-uwaznosc-sluchania",
+      "city": "ustka",
+      "title": "Uważność słuchania – spacer i ćwiczenia",
+      "date": "2027-01-09",
+      "time": "12:00",
+      "category": "warsztaty",
+      "place": "BGSW Ustka",
+      "address": "ul. Gen. Zaruskiego 1a, Ustka",
+      "organizer": "Bałtycka Galeria Sztuki Współczesnej",
+      "price": null,
+      "description": "Spacer dźwiękowy z Ambient Soundmap, w programie wystawy „Bałtyckie Rewizje Soniczne”.",
+      "source": {
+        "name": "Bałtycka Galeria Sztuki Współczesnej",
+        "url": "https://bgsw.pl/baltyckie-rewizje-soniczne/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-09-koncert-wiedenski-johann-strauss-g",
+      "city": "slupsk",
+      "title": "Koncert Wiedeński – Johann Strauss Gala",
+      "date": "2027-01-09",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "wydarzenie gościnne w Filharmonii (organizator zewnętrzny)",
+      "price": "160/140/120 zł",
+      "description": "Arie, duety, walce i polki Straussa, Lehára i Kálmána. Soliści, orkiestra i tancerze.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/koncert-wiedenski-johann-strauss-gala/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-09-zapolska-superstar",
+      "city": "slupsk",
+      "title": "Zapolska Superstar",
+      "date": "2027-01-09",
+      "time": "19:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": "80 zł, ulgowy 65 zł (cennik teatru)",
+      "description": "Spektakl z repertuaru Nowego Teatru w Słupsku.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/zapolska-superstar/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-09-colours-of-tango",
+      "city": "slupsk",
+      "title": "„Lato z Buenos Aires” – koncert Colours of Tango i milonga",
+      "date": "2027-01-09",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Ratusz",
+      "address": "pl. Zwycięstwa 3, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": null,
+      "description": "Harfa, bandoneon i argentyński wokalista Carlos Habiague, potem pokaz mistrzowski i milonga.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3314-lato-z-buenos-aires-w-naszym-miescie-koncert-colours-of-tango"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-10-optymisci-czyli-nasi-w-egipcie",
+      "city": "slupsk",
+      "title": "Optymiści, czyli nasi w Egipcie",
+      "date": "2027-01-10",
+      "time": "15:30",
+      "category": "teatr",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "wydarzenie gościnne w Filharmonii (organizator zewnętrzny)",
+      "price": "tylko sprzedaż internetowa organizatora",
+      "description": "Komedia o rodzinie na pierwszych wspólnych wakacjach all inclusive. Drugi spektakl tego dnia o 18:30.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/optymisci-czyli-nasi-w-egipcie/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-10-zapolska-superstar",
+      "city": "slupsk",
+      "title": "Zapolska Superstar",
+      "date": "2027-01-10",
+      "time": "16:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": "80 zł, ulgowy 65 zł (cennik teatru)",
+      "description": "Spektakl z repertuaru Nowego Teatru w Słupsku.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/zapolska-superstar/"
+      }
+    },
+    {
+      "id": "ustka-2027-01-12-tracklista-dymiter",
+      "city": "ustka",
+      "title": "Tracklista: Marcin Dymiter",
+      "date": "2027-01-12",
+      "time": "17:00",
+      "category": "spotkanie",
+      "place": "BGSW Ustka",
+      "address": "ul. Gen. Zaruskiego 1a, Ustka",
+      "organizer": "Bałtycka Galeria Sztuki Współczesnej",
+      "price": null,
+      "description": "Wydarzenie towarzyszące wystawie „Bałtyckie Rewizje Soniczne”. Wiek 18+.",
+      "source": {
+        "name": "Bałtycka Galeria Sztuki Współczesnej",
+        "url": "https://bgsw.pl/baltyckie-rewizje-soniczne/"
+      }
+    },
+    {
+      "id": "ustka-2027-01-14-uslysz-obraz",
+      "city": "ustka",
+      "title": "Usłysz obraz, zobacz dźwięk – oprowadzanie rodzinne i spektakl",
+      "date": "2027-01-14",
+      "time": "17:00",
+      "category": "dzieci",
+      "place": "BGSW Ustka",
+      "address": "ul. Gen. Zaruskiego 1a, Ustka",
+      "organizer": "Bałtycka Galeria Sztuki Współczesnej",
+      "price": null,
+      "description": "Rodzinne oprowadzanie po wystawie i spektakl audiowizualny. Dla osób od 8 lat.",
+      "source": {
+        "name": "Bałtycka Galeria Sztuki Współczesnej",
+        "url": "https://bgsw.pl/baltyckie-rewizje-soniczne/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-15-grisaille",
+      "city": "slupsk",
+      "title": "Warsztat witrażowego malarstwa grisaille",
+      "date": "2027-01-15",
+      "time": "18:00",
+      "category": "warsztaty",
+      "place": "BGSW Podgrodzie",
+      "address": "ul. Partyzantów 31a, Słupsk",
+      "organizer": "Bałtycka Galeria Sztuki Współczesnej",
+      "price": null,
+      "description": "Malowanie na szkle światłem i cieniem, prowadzi Michał Żesławski. Obowiązują zapisy.",
+      "source": {
+        "name": "Bałtycka Galeria Sztuki Współczesnej",
+        "url": "https://bgsw.pl/warsztat-witrazowego-malarstwa-grisaille/"
+      }
+    },
+    {
+      "id": "ustka-2027-01-15-paris",
+      "city": "ustka",
+      "title": "PARIS! najpiękniejsze piosenki francuskie",
+      "date": "2027-01-15",
+      "time": "18:00",
+      "endTime": "20:00",
+      "category": "koncert",
+      "place": "Dom Kultury w Ustce",
+      "address": "ul. Kosynierów 19, Ustka",
+      "organizer": "Dom Kultury w Ustce",
+      "price": "75 zł, z karnetem kulturalnym 60 zł",
+      "description": "Natalia Lubrano z zespołem w piosenkach m.in. Piaf, Aznavoura, Dassina i ZAZ.",
+      "source": {
+        "name": "Dom Kultury w Ustce",
+        "url": "https://dk.ustka.pl/wydarzenie/paris-najpiekniejsze-piosenki-francuskie/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-15-soul-monika-urlik-big-band",
+      "city": "slupsk",
+      "title": "Soul – Monika Urlik & Big Band",
+      "date": "2027-01-15",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "90/80/75 zł",
+      "description": "Przeboje soulu i R&B, m.in. z repertuaru Arethy Franklin, z big bandem filharmonii.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/soul-monika-urlik-big-band/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-15-psia-krew",
+      "city": "slupsk",
+      "title": "Psia krew",
+      "date": "2027-01-15",
+      "time": "19:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": "80 zł, ulgowy 65 zł (cennik teatru)",
+      "description": "Spektakl z repertuaru Nowego Teatru w Słupsku.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/psia-krew/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-15-janek-traczyk",
+      "city": "slupsk",
+      "title": "Janek Traczyk – piosenki, do których wracamy",
+      "date": "2027-01-15",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Ośrodek Teatralny Rondo",
+      "address": "ul. Niedziałkowskiego 5a, Słupsk",
+      "organizer": "organizator zewnętrzny (tel. 513 207 643)",
+      "price": "Bilety online",
+      "description": "Aktor musicalowy przy fortepianie: Wodecki, Krajewski, Cohen i utwory autorskie.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3307-janek-traczyk-piosenki-do-ktorych-wracamy-15-01-2027-slupsk-teatr-rondo"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-16-orkiestra-ksiezniczek-noworoczny-k",
+      "city": "slupsk",
+      "title": "Orkiestra Księżniczek – Noworoczny Koncert Wiedeński",
+      "date": "2027-01-16",
+      "time": "16:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "wydarzenie gościnne w Filharmonii (organizator zewnętrzny)",
+      "price": "229/199 zł",
+      "description": "Noworoczny koncert wiedeński z solistami. Drugi koncert tego dnia o 19:00.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/orkiestra-ksiezniczek-noworoczny-koncert-wiedenski-2/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-16-psia-krew",
+      "city": "slupsk",
+      "title": "Psia krew",
+      "date": "2027-01-16",
+      "time": "19:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": "80 zł, ulgowy 65 zł (cennik teatru)",
+      "description": "Spektakl z repertuaru Nowego Teatru w Słupsku.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/psia-krew/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-17-psia-krew",
+      "city": "slupsk",
+      "title": "Psia krew",
+      "date": "2027-01-17",
+      "time": "16:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": "80 zł, ulgowy 65 zł (cennik teatru)",
+      "description": "Spektakl z repertuaru Nowego Teatru w Słupsku.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/psia-krew/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-17-w-blasku-operetki",
+      "city": "slupsk",
+      "title": "W blasku operetki",
+      "date": "2027-01-17",
+      "time": "18:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "wydarzenie gościnne w Filharmonii (organizator zewnętrzny)",
+      "price": "140/130/90 zł",
+      "description": "Największe przeboje operetki na dobry początek roku, z muzyką na żywo.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/w-blasku-operetki/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-18-wzorowe-poczatki",
+      "city": "slupsk",
+      "title": "Wzorowe początki – zaprojektuj i uszyj własny T-shirt",
+      "date": "2027-01-18",
+      "time": "16:00",
+      "category": "warsztaty",
+      "place": "BGSW Podgrodzie",
+      "address": "ul. Partyzantów 31a, Słupsk",
+      "organizer": "Bałtycka Galeria Sztuki Współczesnej",
+      "price": "120 zł za 4 spotkania",
+      "description": "Cykl czterech spotkań: 18 i 25 stycznia oraz 1 i 8 lutego, zawsze o 16:00. Obowiązują zapisy.",
+      "source": {
+        "name": "Bałtycka Galeria Sztuki Współczesnej",
+        "url": "https://bgsw.pl/wzorowe-poczatki/"
+      }
+    },
+    {
+      "id": "ustka-2027-01-20-w-poszukiwaniu-ciszy",
+      "city": "ustka",
+      "title": "Pokaz filmu „W poszukiwaniu ciszy”",
+      "date": "2027-01-20",
+      "time": "17:00",
+      "category": "kino",
+      "place": "BGSW Ustka",
+      "address": "ul. Gen. Zaruskiego 1a, Ustka",
+      "organizer": "Bałtycka Galeria Sztuki Współczesnej",
+      "price": null,
+      "description": "Film dokumentalny „In Pursuit of Silence”. Dla widzów od 12 lat.",
+      "source": {
+        "name": "Bałtycka Galeria Sztuki Współczesnej",
+        "url": "https://bgsw.pl/baltyckie-rewizje-soniczne/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-20-kameralne-srody-styczen-2",
+      "city": "slupsk",
+      "title": "Kameralne środy – styczeń",
+      "date": "2027-01-20",
+      "time": "18:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – foyer (I piętro)",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "20 zł",
+      "description": "Koncert muzyki kameralnej z cyklu „Dźwięki aMuz w Filharmonii”, blisko artystów, w górnym foyer.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/kameralne-srody-styczen-2/"
+      }
+    },
+    {
+      "id": "ustka-2027-01-23-sciezki-bezdzwieczne",
+      "city": "ustka",
+      "title": "Ścieżki (bez)dźwięczne – warsztat rodzinny",
+      "date": "2027-01-23",
+      "time": "14:00",
+      "category": "dzieci",
+      "place": "BGSW Ustka",
+      "address": "ul. Gen. Zaruskiego 1a, Ustka",
+      "organizer": "Bałtycka Galeria Sztuki Współczesnej",
+      "price": null,
+      "description": "Eksperymentalny warsztat dla osób od 8 lat. Obowiązują zapisy.",
+      "source": {
+        "name": "Bałtycka Galeria Sztuki Współczesnej",
+        "url": "https://bgsw.pl/baltyckie-rewizje-soniczne/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-23-pod-wloskim-niebem-3",
+      "city": "slupsk",
+      "title": "Pod włoskim niebem",
+      "date": "2027-01-23",
+      "time": "15:00",
+      "category": "teatr",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "wydarzenie gościnne w Filharmonii (organizator zewnętrzny)",
+      "price": "tylko sprzedaż internetowa organizatora",
+      "description": "Spektakl muzyczny przełożony z 8 listopada 2026 – wcześniej kupione bilety są ważne. Drugi spektakl o 18:00.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/pod-wloskim-niebem-3/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-24-meskie-brzmienia-mocne-uderzenie",
+      "city": "slupsk",
+      "title": "Męskie brzmienia – mocne uderzenie",
+      "date": "2027-01-24",
+      "time": "15:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "wydarzenie gościnne w Filharmonii (organizator zewnętrzny)",
+      "price": "tylko sprzedaż internetowa organizatora",
+      "description": "Męski chór rozrywkowy i znane przeboje w nowych aranżacjach. Drugi koncert tego dnia o 18:00.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/meskie-brzmienia-mocne-uderzenie/"
+      }
+    },
+    {
+      "id": "ustka-2027-01-27-dlaczego-pojechales-sam",
+      "city": "ustka",
+      "title": "Dlaczego pojechałeś sam? – spotkanie z podróżnikiem",
+      "date": "2027-01-27",
+      "time": "17:00",
+      "category": "spotkanie",
+      "place": "Biblioteka Miejska w Ustce",
+      "address": "ul. Kopernika 22, Ustka",
+      "organizer": "Biblioteka Miejska w Ustce",
+      "price": "Wstęp wolny",
+      "description": "Przemysław Chrapliwy o samotnej wyprawie przez Syberię: 25 tysięcy kilometrów i spotkani ludzie.",
+      "source": {
+        "name": "Miasto Ustka",
+        "url": "https://www.ustka.pl/pl/wydarzenie/3/11658/dlaczego-pojechales-sam-spotkanie-z-podroznikiem-przemyslawem-chrapliwym"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-29-crazy-world-zwariowany-swiat-muzyk",
+      "city": "slupsk",
+      "title": "Crazy World – Zwariowany Świat Muzyki Filmowej",
+      "date": "2027-01-29",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "90/80/75 zł",
+      "description": "Znane tematy filmowe, a w centrum wieczoru muzyka Henry’ego Manciniego.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/crazy-world-zwariowany-swiat-muzyki-filmowej/"
+      }
+    },
+    {
+      "id": "ustka-2027-01-31-wosp",
+      "city": "ustka",
+      "title": "35. Finał Wielkiej Orkiestry Świątecznej Pomocy",
+      "date": "2027-01-31",
+      "time": "08:00",
+      "endTime": "21:00",
+      "category": "inne",
+      "place": "Dom Kultury w Ustce",
+      "address": "ul. Kosynierów 19, Ustka",
+      "organizer": "Dom Kultury w Ustce",
+      "price": null,
+      "description": "Dom Kultury jest ustecką siedzibą sztabu WOŚP i zaprasza do wspólnego grania.",
+      "source": {
+        "name": "Dom Kultury w Ustce",
+        "url": "https://dk.ustka.pl/wydarzenie/wielka-orkiestra-swiatecznej-pomocy-final-31-stycznia-2027-r/"
+      }
+    },
+    {
+      "id": "slupsk-2027-01-31-koncert-familijny-kraina-lodu-filh",
+      "city": "slupsk",
+      "title": "Koncert familijny „Kraina Lodu – Filharmonia ma moc!”",
+      "date": "2027-01-31",
+      "time": "12:00",
+      "category": "dzieci",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "60 zł",
+      "description": "Piosenki z filmu na żywo z orkiestrą. Śpiewa Kasia Łaska, znana z polskiego dubbingu.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/koncert-familijny-kraina-lodu-filharmonia-ma-moc/"
+      }
+    },
+    {
+      "id": "slupsk-2027-02-01-zimowa-kraina",
+      "city": "slupsk",
+      "title": "Zimowa Kraina – ferie w Słupskim Ośrodku Kultury",
+      "date": "2027-02-01",
+      "time": null,
+      "endDate": "2027-02-05",
+      "category": "dzieci",
+      "place": "Ośrodek Teatralny Rondo",
+      "address": "ul. Niedziałkowskiego 5a, Słupsk",
+      "organizer": "Słupski Ośrodek Kultury",
+      "price": "700 zł za turnus",
+      "description": "Tydzień warsztatów dla dzieci 7–12 lat, codziennie 8:00–16:00, z obiadem. Obowiązują zapisy.",
+      "source": {
+        "name": "Słupski Ośrodek Kultury",
+        "url": "https://www.sok.slupsk.pl/index.php/kalendarium/3316-zimowa-kraina-ferie-w-slupskim-osrodku-kultury"
+      }
+    },
+    {
+      "id": "ustka-2027-02-01-warsztaty-sluchowiskowe",
+      "city": "ustka",
+      "title": "Feryjne warsztaty słuchowiskowe dla dzieci",
+      "date": "2027-02-01",
+      "time": null,
+      "endDate": "2027-02-03",
+      "category": "dzieci",
+      "place": "BGSW Ustka",
+      "address": "ul. Gen. Zaruskiego 1a, Ustka",
+      "organizer": "Bałtycka Galeria Sztuki Współczesnej",
+      "price": null,
+      "description": "Prowadzi Hubert Wińczyk. Wiek 11–14 lat, 1–3 lutego o 11:00. Obowiązują zapisy.",
+      "source": {
+        "name": "Bałtycka Galeria Sztuki Współczesnej",
+        "url": "https://bgsw.pl/baltyckie-rewizje-soniczne/"
+      }
+    },
+    {
+      "id": "slupsk-2027-02-05-tramwaj-zwany-pozadaniem",
+      "city": "slupsk",
+      "title": "Tramwaj zwany pożądaniem (18+)",
+      "date": "2027-02-05",
+      "time": "19:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": "80 zł, ulgowy 65 zł (cennik teatru)",
+      "description": "Dramat Tennessee Williamsa na scenie Nowego Teatru. Tylko dla widzów od 18 lat.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/tramwaj-zwany-pozadaniem/"
+      }
+    },
+    {
+      "id": "slupsk-2027-02-06-koncert-wiedenski-w-krainie-czarda",
+      "city": "slupsk",
+      "title": "Koncert Wiedeński „W Krainie Czardasza”",
+      "date": "2027-02-06",
+      "time": "18:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "wydarzenie gościnne w Filharmonii (organizator zewnętrzny)",
+      "price": "160/140/120 zł",
+      "description": "Strauss, Kálmán, Lehár i pieśni cygańskie w wykonaniu solistów, orkiestry i tancerzy.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/koncert-wiedenski-w-krainie-czardasza/"
+      }
+    },
+    {
+      "id": "slupsk-2027-02-06-tramwaj-zwany-pozadaniem",
+      "city": "slupsk",
+      "title": "Tramwaj zwany pożądaniem (18+)",
+      "date": "2027-02-06",
+      "time": "19:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": "80 zł, ulgowy 65 zł (cennik teatru)",
+      "description": "Dramat Tennessee Williamsa na scenie Nowego Teatru. Tylko dla widzów od 18 lat.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/tramwaj-zwany-pozadaniem/"
+      }
+    },
+    {
+      "id": "slupsk-2027-02-07-tramwaj-zwany-pozadaniem",
+      "city": "slupsk",
+      "title": "Tramwaj zwany pożądaniem (18+)",
+      "date": "2027-02-07",
+      "time": "16:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": "80 zł, ulgowy 65 zł (cennik teatru)",
+      "description": "Dramat Tennessee Williamsa na scenie Nowego Teatru. Tylko dla widzów od 18 lat.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/tramwaj-zwany-pozadaniem/"
+      }
+    },
+    {
+      "id": "slupsk-2027-02-07-the-gentlemen-show",
+      "city": "slupsk",
+      "title": "The Gentlemen Show",
+      "date": "2027-02-07",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "wydarzenie gościnne w Filharmonii (organizator zewnętrzny)",
+      "price": "180/160 zł",
+      "description": "Trzej wokaliści z zespołem i światowe przeboje: od popu i rocka po jazz.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/the-gentlemen-show/"
+      }
+    },
+    {
+      "id": "slupsk-2027-02-12-z-okazji-walentynek",
+      "city": "slupsk",
+      "title": "Z okazji Walentynek",
+      "date": "2027-02-12",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "90/80/75 zł",
+      "description": "Karolina Trębacz i Michał Grobelny z orkiestrą symfoniczną w programie o miłości.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/z-okazji-walentynek/"
+      }
+    },
+    {
+      "id": "slupsk-2027-02-12-akt-rownolegly",
+      "city": "slupsk",
+      "title": "Akt równoległy",
+      "date": "2027-02-12",
+      "time": "19:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": "80 zł, ulgowy 65 zł (cennik teatru)",
+      "description": "Spektakl z repertuaru Nowego Teatru w Słupsku.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/akt-rownolegly/"
+      }
+    },
+    {
+      "id": "slupsk-2027-02-13-akt-rownolegly",
+      "city": "slupsk",
+      "title": "Akt równoległy",
+      "date": "2027-02-13",
+      "time": "19:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": "80 zł, ulgowy 65 zł (cennik teatru)",
+      "description": "Spektakl z repertuaru Nowego Teatru w Słupsku.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/akt-rownolegly/"
+      }
+    },
+    {
+      "id": "slupsk-2027-02-14-akt-rownolegly",
+      "city": "slupsk",
+      "title": "Akt równoległy",
+      "date": "2027-02-14",
+      "time": "16:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": "80 zł, ulgowy 65 zł (cennik teatru)",
+      "description": "Spektakl z repertuaru Nowego Teatru w Słupsku.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/akt-rownolegly/"
+      }
+    },
+    {
+      "id": "slupsk-2027-02-14-mamma-mia-2",
+      "city": "slupsk",
+      "title": "Mamma Mia 2",
+      "date": "2027-02-14",
+      "time": "17:00",
+      "category": "teatr",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "wydarzenie gościnne w Filharmonii (organizator zewnętrzny)",
+      "price": "150 zł",
+      "description": "Widowisko Teatru Variete Muza z przebojami zespołu ABBA śpiewanymi na żywo.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/mamma-mia-2/"
+      }
+    },
+    {
+      "id": "slupsk-2027-02-17-kameralne-srody-luty-2",
+      "city": "slupsk",
+      "title": "Kameralne środy – luty",
+      "date": "2027-02-17",
+      "time": "18:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – foyer (I piętro)",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "20 zł",
+      "description": "Koncert muzyki kameralnej z cyklu „Dźwięki aMuz w Filharmonii”, blisko artystów, w górnym foyer.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/kameralne-srody-luty-2/"
+      }
+    },
+    {
+      "id": "slupsk-2027-02-18-rubinowe-gody-cz-2",
+      "city": "slupsk",
+      "title": "Rubinowe gody cz. 2",
+      "date": "2027-02-18",
+      "time": "19:00",
+      "category": "teatr",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "wydarzenie gościnne w Filharmonii (organizator zewnętrzny)",
+      "price": "135/90 zł",
+      "description": "Dalszy ciąg komedii o małżeństwie Grażyny i Mariana, tym razem z wątkiem kryminalnym.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/rubinowe-gody-cz-2/"
+      }
+    },
+    {
+      "id": "slupsk-2027-02-20-maly-ksiaze",
+      "city": "slupsk",
+      "title": "Mały Książę",
+      "date": "2027-02-20",
+      "time": "19:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": "80 zł, ulgowy 65 zł (cennik teatru)",
+      "description": "Spektakl na motywach książki Antoine’a de Saint-Exupéry’ego.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/maly-ksiaze/"
+      }
+    },
+    {
+      "id": "slupsk-2027-02-26-fortepian-pelen-namietnosci",
+      "city": "slupsk",
+      "title": "Fortepian pełen namiętności",
+      "date": "2027-02-26",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "60/55/50 zł",
+      "description": "Koncert symfoniczny, w programie m.in. Rapsodia na temat Paganiniego Rachmaninowa.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/fortepian-pelen-namietnosci/"
+      }
+    },
+    {
+      "id": "slupsk-2027-02-26-niech-no-tylko-zakwitna-jablonie",
+      "city": "slupsk",
+      "title": "Niech no tylko zakwitną jabłonie",
+      "date": "2027-02-26",
+      "time": "19:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": "80 zł, ulgowy 65 zł (cennik teatru)",
+      "description": "Muzyczny spektakl według Agnieszki Osieckiej.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/niech-no-tylko-zakwitna-jablonie/"
+      }
+    },
+    {
+      "id": "slupsk-2027-02-27-kabaret-moralnego-niepokoju-normal",
+      "city": "slupsk",
+      "title": "Kabaret Moralnego Niepokoju – „Normalne to to nie jest”",
+      "date": "2027-02-27",
+      "time": "15:00",
+      "category": "teatr",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "wydarzenie gościnne w Filharmonii (organizator zewnętrzny)",
+      "price": "150 zł",
+      "description": "Program kabaretowy o absurdach codzienności.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/kabaret-moralnego-niepokoju-normalne-to-to-nie-jest/"
+      }
+    },
+    {
+      "id": "slupsk-2027-02-27-niech-no-tylko-zakwitna-jablonie",
+      "city": "slupsk",
+      "title": "Niech no tylko zakwitną jabłonie",
+      "date": "2027-02-27",
+      "time": "19:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": "80 zł, ulgowy 65 zł (cennik teatru)",
+      "description": "Muzyczny spektakl według Agnieszki Osieckiej.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/niech-no-tylko-zakwitna-jablonie/"
+      }
+    },
+    {
+      "id": "slupsk-2027-02-28-niech-no-tylko-zakwitna-jablonie",
+      "city": "slupsk",
+      "title": "Niech no tylko zakwitną jabłonie",
+      "date": "2027-02-28",
+      "time": "16:00",
+      "category": "teatr",
+      "place": "Nowy Teatr im. Witkacego",
+      "address": "ul. Lutosławskiego 1, Słupsk",
+      "organizer": "Nowy Teatr im. Witkacego w Słupsku",
+      "price": "80 zł, ulgowy 65 zł (cennik teatru)",
+      "description": "Muzyczny spektakl według Agnieszki Osieckiej.",
+      "source": {
+        "name": "Nowy Teatr im. Witkacego",
+        "url": "https://nowyteatr.pl/spektakle/niech-no-tylko-zakwitna-jablonie/"
+      }
+    },
+    {
+      "id": "slupsk-2027-03-02-goniac-kormorany",
+      "city": "slupsk",
+      "title": "Goniąc kormorany",
+      "date": "2027-03-02",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "wydarzenie gościnne w Filharmonii (organizator zewnętrzny)",
+      "price": "185/170/90 zł",
+      "description": "Polskie przeboje sprzed lat z orkiestrą, solistami i baletem.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/goniac-kormorany/"
+      }
+    },
+    {
+      "id": "slupsk-2027-03-03-kameralne-srody-marzec-4",
+      "city": "slupsk",
+      "title": "Kameralne środy – marzec",
+      "date": "2027-03-03",
+      "time": "18:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – foyer (I piętro)",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "20 zł",
+      "description": "Koncert muzyki kameralnej z cyklu „Dźwięki aMuz w Filharmonii”, blisko artystów, w górnym foyer.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/kameralne-srody-marzec-4/"
+      }
+    },
+    {
+      "id": "slupsk-2027-03-04-the-best-of",
+      "city": "slupsk",
+      "title": "Czerwone Gitary – The best of",
+      "date": "2027-03-04",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "wydarzenie gościnne w Filharmonii (organizator zewnętrzny)",
+      "price": "tylko sprzedaż internetowa organizatora",
+      "description": "Dwugodzinny koncert z największymi przebojami zespołu i nowymi utworami.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/the-best-of/"
+      }
+    },
+    {
+      "id": "slupsk-2027-03-12-na-sw-patryka",
+      "city": "slupsk",
+      "title": "Na św. Patryka",
+      "date": "2027-03-12",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "90/80/75 zł",
+      "description": "Muzyka irlandzka w symfonicznym wydaniu i pokazy tańca irlandzkiego.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/na-sw-patryka/"
+      }
+    },
+    {
+      "id": "slupsk-2027-03-14-anna-i-anna",
+      "city": "slupsk",
+      "title": "Anna i Anna",
+      "date": "2027-03-14",
+      "time": "17:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "wydarzenie gościnne w Filharmonii (organizator zewnętrzny)",
+      "price": "140 zł",
+      "description": "Piosenki Anny German i Anny Jantar w formie koncertu z fabułą.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/anna-i-anna/"
+      }
+    },
+    {
+      "id": "slupsk-2027-03-19-wieczor-z-laureatem-konkursu-wieni",
+      "city": "slupsk",
+      "title": "Wieczór z laureatem Konkursu Wieniawskiego",
+      "date": "2027-03-19",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "60/55/50 zł",
+      "description": "Koncert symfoniczny z udziałem laureatki międzynarodowego konkursu skrzypcowego.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/wieczor-z-laureatem-konkursu-wieniawskiego/"
+      }
+    },
+    {
+      "id": "slupsk-2027-04-09-nie-tylko-musical-najlepsi-studenc",
+      "city": "slupsk",
+      "title": "Nie tylko musical – najlepsi studenci AM w Gdańsku",
+      "date": "2027-04-09",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "60/55/50 zł",
+      "description": "Na scenie najzdolniejsi studenci gdańskiej Akademii Muzycznej.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/nie-tylko-musical-najlepsi-studenci-am-w-gdansku/"
+      }
+    },
+    {
+      "id": "slupsk-2027-04-16-arcydziela-muzyki-fortepianowej-od",
+      "city": "slupsk",
+      "title": "Arcydzieła muzyki fortepianowej od Bacha do Musorgskiego",
+      "date": "2027-04-16",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "wydarzenie gościnne w Filharmonii (organizator zewnętrzny)",
+      "price": "tylko sprzedaż internetowa organizatora",
+      "description": "Recital Marty Czech: Bach, Chopin, Liszt i „Obrazki z wystawy” Musorgskiego.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/arcydziela-muzyki-fortepianowej-od-bacha-do-musorgskiego/"
+      }
+    },
+    {
+      "id": "slupsk-2027-04-18-koncert-familijny-viva-america",
+      "city": "slupsk",
+      "title": "Koncert familijny VIVA AMERICA",
+      "date": "2027-04-18",
+      "time": "12:00",
+      "category": "dzieci",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "60 zł",
+      "description": "Muzyczny rejs do obu Ameryk z orkiestrą dętą filharmonii.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/koncert-familijny-viva-america/"
+      }
+    },
+    {
+      "id": "slupsk-2027-04-21-kameralne-srody-kwiecien-4",
+      "city": "slupsk",
+      "title": "Kameralne środy – kwiecień",
+      "date": "2027-04-21",
+      "time": "18:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – foyer (I piętro)",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "20 zł",
+      "description": "Koncert muzyki kameralnej z cyklu „Dźwięki aMuz w Filharmonii”, blisko artystów, w górnym foyer.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/kameralne-srody-kwiecien-4/"
+      }
+    },
+    {
+      "id": "slupsk-2027-04-23-wieczor-z-chopinem-i-czajkowskim",
+      "city": "slupsk",
+      "title": "Wieczór z Chopinem i Czajkowskim",
+      "date": "2027-04-23",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "60/55/50 zł",
+      "description": "Koncert f-moll Chopina z gitarą zamiast fortepianu oraz muzyka baletowa Czajkowskiego.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/wieczor-z-chopinem-i-czajkowskim/"
+      }
+    },
+    {
+      "id": "slupsk-2027-05-07-ta-ta-ta-taaaa-na-urodziny-beethov",
+      "city": "slupsk",
+      "title": "Ta-ta-ta-taaaa na urodziny Beethovena",
+      "date": "2027-05-07",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "60/55/50 zł",
+      "description": "Koncert symfoniczny poświęcony Beethovenowi.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/ta-ta-ta-taaaa-na-urodziny-beethovena/"
+      }
+    },
+    {
+      "id": "slupsk-2027-05-21-w-hiszpanskich-rytmach",
+      "city": "slupsk",
+      "title": "W hiszpańskich rytmach",
+      "date": "2027-05-21",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "60/55/50 zł",
+      "description": "Gershwin, zarzuela i kompozytorzy meksykańscy: Hiszpania, Kuba i Meksyk w jednym koncercie.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/w-hiszpanskich-rytmach/"
+      }
+    },
+    {
+      "id": "slupsk-2027-05-30-koncert-familijny-z-okazji-dnia-dz",
+      "city": "slupsk",
+      "title": "Koncert familijny z okazji Dnia Dziecka",
+      "date": "2027-05-30",
+      "time": "12:00",
+      "category": "dzieci",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "50 zł",
+      "description": "Muzyka z filmów Disneya w wykonaniu orkiestry.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/koncert-familijny-z-okazji-dnia-dziecka-filmowo-musicalowo-symfonicznie/"
+      }
+    },
+    {
+      "id": "slupsk-2027-06-04-muzyczna-podroz-dookola-swiata-2",
+      "city": "slupsk",
+      "title": "Muzyczna podróż dookoła świata",
+      "date": "2027-06-04",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "70/65/60 zł",
+      "description": "Orkiestra spotyka instrumenty etniczne i elektronikę.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/muzyczna-podroz-dookola-swiata-2/"
+      }
+    },
+    {
+      "id": "slupsk-2027-06-13-piotr-baltroczyk",
+      "city": "slupsk",
+      "title": "Piotr Bałtroczyk",
+      "date": "2027-06-13",
+      "time": "18:00",
+      "category": "teatr",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "wydarzenie gościnne w Filharmonii (organizator zewnętrzny)",
+      "price": "tylko sprzedaż internetowa organizatora",
+      "description": "Prawie dwugodzinny występ w stylu stand-up.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/piotr-baltroczyk/"
+      }
+    },
+    {
+      "id": "slupsk-2027-06-18-wielki-final-sezonu-gershwin-mozdz",
+      "city": "slupsk",
+      "title": "Wielki finał sezonu – Gershwin / Możdżer / Ravel",
+      "date": "2027-06-18",
+      "time": "19:00",
+      "category": "koncert",
+      "place": "Polska Filharmonia Sinfonia Baltica – sala koncertowa",
+      "address": "ul. Jana Pawła II 3, Słupsk",
+      "organizer": "Polska Filharmonia Sinfonia Baltica im. W. Kilara",
+      "price": "170 zł",
+      "description": "Jazz i klasyka na zakończenie sezonu artystycznego.",
+      "source": {
+        "name": "Polska Filharmonia Sinfonia Baltica",
+        "url": "https://www.filharmonia.sinfoniabaltica.pl/repertuar/wielki-final-sezonu-gershwin-mozdzer-ravel/"
+      }
+    }
+  ]
+}
