@@ -2,7 +2,7 @@
 
 > **Dla AI / nowej sesji:** przeczytaj cały plik przed zmianami, a po zmianie go zaktualizuj. Repo jest publiczne: żadnych haseł, kluczy ani danych prywatnych.
 
-Stan: 2026-12-22, wersja 1.
+Stan: 2026-12-23, wersja 2.
 
 ## Współpraca
 
@@ -83,6 +83,7 @@ Playwright, telefon 390×844, strefa Europe/Warsaw, bez błędów JS i bez 404. 
 ## Historia
 
 - 2026-12-22 (v1): pierwsza wersja, 97 wydarzeń, miasta Słupsk i Ustka.
+- 2026-12-23 (v2): nowa ikonka – bilet na tle zachodu słońca i fale.
 
 ## Otwarte sprawy
 
