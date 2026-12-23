@@ -2,7 +2,7 @@
 
 > **Dla AI / nowej sesji:** przeczytaj cały plik przed zmianami, a po zmianie go zaktualizuj. Repo jest publiczne: żadnych haseł, kluczy ani danych prywatnych.
 
-Stan: 2026-12-23, wersja 2.
+Stan: 2026-12-23, wersja 3.
 
 ## Współpraca
 
@@ -84,6 +84,7 @@ Playwright, telefon 390×844, strefa Europe/Warsaw, bez błędów JS i bez 404. 
 
 - 2026-12-22 (v1): pierwsza wersja, 97 wydarzeń, miasta Słupsk i Ustka.
 - 2026-12-23 (v2): nowa ikonka – bilet na tle zachodu słońca i fale.
+- 2026-12-23 (v3): karta „Postaw kawę” na Odkrywaj i Zapisane (`kawa-qr.png`, buycoffee.to/kawadlalastminute).
 
 ## Otwarte sprawy
 
@@ -92,4 +93,3 @@ Playwright, telefon 390×844, strefa Europe/Warsaw, bez błędów JS i bez 404. 
 - Nowy Teatr: poranne spektakle w dni robocze pominięte. Repertuar od marca do sprawdzenia.
 - Filharmonia: poranne „Lekcje z filharmonią” dla szkół pominięte.
 - Do sprawdzenia: strona miasta Słupsk, biblioteki, ośrodki sportu. Przed sezonem letnim aktualizować Ustkę częściej.
-- Karta „Postaw kawę” ukryta. Może wrócić z nowym linkiem.

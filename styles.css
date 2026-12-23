@@ -130,6 +130,7 @@ main{max-width:720px;margin:-30px auto 0;padding:0 12px 24px}
 .kroki b{display:block}.kroki small{color:var(--mut)}
 
 /* postaw kawę (jak w „Kiedy wywóz?”) */
+.coffee{display:flex;gap:14px;align-items:center;background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 16%,var(--card)),color-mix(in srgb,#fb923c 12%,var(--card)));border:1px solid color-mix(in srgb,var(--acc) 55%,var(--card))}
 .kqr{width:112px;height:112px;flex:none;border-radius:10px;background:#fff;padding:4px}
 .ctext{flex:1;min-width:0}
 .ctext h2{margin:0 0 4px;font-size:17px}
